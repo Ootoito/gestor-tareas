@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="calculadora">
+    <div class="topbar">
+      <button class="btn chip" id="btnTema" title="Cambiar tema">☀️/🌙</button>
+      <button class="btn chip" id="btnCientifica" title="Modo científico">SCI</button>
+    </div>
+
+    <div class="pantalla" id="pantalla">0</div>
+
+    <div class="historial" id="historial"></div>
+
+    <!-- Panel científico (oculto por defecto) -->
+    <div class="cientifica" id="panelCientifica" hidden>
+      <button class="btn util" onclick="operacionUnaria('sq')">x²</button>
+      <button class="btn util" onclick="operacionUnaria('inv')">1/x</button>
+      <button class="btn util" onclick="operacionUnaria('sin')">sin</button>
+      <button class="btn util" onclick="operacionUnaria('cos')">cos</button>
+      <button class="btn util" onclick="operacionUnaria('tan')">tan</button>
+      <button class="btn util" onclick="operacionUnaria('ln')">ln</button>
+      <button class="btn util" onclick="operacionUnaria('log')">log</button>
+      <button class="btn util" onclick="operacionUnaria('sqrt')">√</button>
+    </div>
+
+    <div class="botones">
+      <button class="btn danger" onclick="limpiar()">C</button>
+      <button class="btn util" onclick="borrar()">⌫</button>
+      <button class="btn util" onclick="usarAns()">ANS</button>
+      <button class="btn op" onclick="operacion('/')">÷</button>
+
+      <button class="btn util" onclick="porcentaje()">%</button>
+      <button class="btn" onclick="agregarNumero('7')">7</button>
+      <button class="btn" onclick="agregarNumero('8')">8</button>
+      <button class="btn" onclick="agregarNumero('9')">9</button>
+
+      <button class="btn op" onclick="operacion('*')">×</button>
+      <button class="btn" onclick="agregarNumero('4')">4</button>
+      <button class="btn" onclick="agregarNumero('5')">5</button>
+      <button class="btn" onclick="agregarNumero('6')">6</button>
+
+      <button class="btn op" onclick="operacion('-')">-</button>
+      <button class="btn" onclick="agregarNumero('1')">1</button>
+      <button class="btn" onclick="agregarNumero('2')">2</button>
+      <button class="btn" onclick="agregarNumero('3')">3</button>
+
+      <button class="btn util" onclick="cambiarSigno()">±</button>
+      <button class="btn cero" onclick="agregarNumero('0')">0</button>
+      <button class="btn" onclick="agregarNumero('.')">.</button>
+      <button class="btn igual" onclick="calcular()">=</button>
+      <button class="btn op" onclick="operacion('+')">+</button>
+    </div>
+	<a href="manual.html" class="manual-btn">Manual de usuario</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
